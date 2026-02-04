@@ -58,9 +58,9 @@ This abstraction preserves **compartmental transport behavior** without anatomic
 
 **Governing equation:**
 
-\[
+$\[
 \frac{\partial c}{\partial t} = \nabla \cdot ( D \nabla c )
-\]
+\]$
 
 Where:
 - \( c \) = antigen concentration  
@@ -81,20 +81,20 @@ These assumptions are deliberate and conservative.
 ### 5.1 Domain-Specific Diffusivity
 | Domain | Diffusivity |
 |------|-------------|
-| Cortex | \( D_{cortex} \) |
-| Medulla | \( D_{medulla} \) |
+| Cortex | $\( D_{cortex} \)$ |
+| Medulla | $\( D_{medulla} \)$ |
 
 A **diffusivity ratio** is defined:
 
-\[
+$\[
 r = \frac{D_{medulla}}{D_{cortex}}
-\]
+\]$
 
 ### 5.2 Parametric Sweep
 - Sweep range:  
-  \[
+  $\[
   r \in [0.1, 1]
-  \]
+  \]$
 - Purpose: quantify transport delay induced by tissue heterogeneity
 
 ---
@@ -104,9 +104,9 @@ r = \frac{D_{medulla}}{D_{cortex}}
 ### 6.1 Inlet Boundary
 - **Type:** Dirichlet  
 - **Condition:**  
-  \[
+  $\[
   c = c_0
-  \]
+  \]$
 - Represents continuous antigen influx
 
 ### 6.2 Remaining Boundaries
@@ -123,13 +123,13 @@ r = \frac{D_{medulla}}{D_{cortex}}
 
 ### 7.2 Time Horizon
 - Typical range:  
-  \[
+  $\[
   t \in [0, 6000] \; \text{s}
-  \]
+  \]$
 
 ### 7.3 Solver Notes
 - Automatic time stepping
-- Consistent initial conditions: \( c(t=0)=0 \)
+- Consistent initial conditions: $\( c(t=0)=0 \)$
 - Solver stability monitored during parametric sweeps
 
 ---
